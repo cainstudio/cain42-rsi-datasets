@@ -1,0 +1,14 @@
+{
+ "schema": "cain42.rsi.dataset.v1",
+ "lineage_record": {
+  "arm": "string",
+  "seed": "int",
+  "train_curve": "[float] held-out success per generation",
+  "transfer_curve": "{domain: [float]}",
+  "objectives": "{early_success, late_success, admitted, certified, transfer_near, transfer_far, units}",
+  "cost": "{units, solver_calls, diagnoses, fits, probe_tasks, probe_points}",
+  "attempts": "int",
+  "frozen_best": "[procedure]"
+ },
+ "license": "CC-BY-4.0"
+}
