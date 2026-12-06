@@ -4,6 +4,10 @@ Raw, per-seed, per-arm lineage data for CAIN-42 recursive-self-improvement exper
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED**
 
+## KSR-86 (`ksr86/`)
+
+10 seeds × 4 arms of the scaled action-synthesis experiment: `confirm.jsonl`, `KSR86_STATISTICS.json`, `preregistration.json`.
+
 ## KSR-83 (`ksr83/`)
 
 | file | contents |
