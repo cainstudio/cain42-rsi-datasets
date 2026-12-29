@@ -24,4 +24,4 @@ rows = lines("ksr83/confirm.jsonl")
 print(by_arm(rows))
 ```
 
-CC-BY-4.0.
+Licence: [Apache License 2.0](LICENSE).
